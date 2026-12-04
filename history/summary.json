@@ -5,18 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/sebastian-jaeger.me.ico",
     "slug": "sebastian-jaeger-me",
     "status": "down",
-    "uptime": "98.97%",
+    "uptime": "98.95%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "50.82%",
-    "uptimeYear": "95.90%",
+    "uptimeMonth": "49.83%",
+    "uptimeYear": "95.82%",
     "time": 301,
     "timeDay": 60,
-    "timeWeek": 95,
-    "timeMonth": 146,
+    "timeWeek": 93,
+    "timeMonth": 119,
     "timeYear": 261,
     "dailyMinutesDown": {
-      "2026-12-04": 11,
+      "2026-12-04": 441,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -39,19 +39,20 @@
     "url": "https://mail.sebastian-jaeger.me",
     "icon": "https://icons.duckduckgo.com/ip3/mail.sebastian-jaeger.me.ico",
     "slug": "mail-sebastian-jaeger-me",
-    "status": "up",
+    "status": "down",
     "uptime": "99.65%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 939,
+    "time": 940,
     "timeDay": 583,
-    "timeWeek": 665,
-    "timeMonth": 721,
+    "timeWeek": 654,
+    "timeMonth": 701,
     "timeYear": 805,
     "dailyMinutesDown": {
-      "2025-12-22": 72
+      "2025-12-22": 72,
+      "2026-12-04": 0
     }
   },
   {
@@ -59,19 +60,20 @@
     "url": "https://mail.jaegr.de",
     "icon": "https://icons.duckduckgo.com/ip3/mail.jaegr.de.ico",
     "slug": "mail-jaegr-de",
-    "status": "up",
+    "status": "down",
     "uptime": "99.68%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 911,
     "timeDay": 1766,
-    "timeWeek": 882,
-    "timeMonth": 832,
+    "timeWeek": 904,
+    "timeMonth": 829,
     "timeYear": 831,
     "dailyMinutesDown": {
-      "2025-12-22": 111
+      "2025-12-22": 111,
+      "2026-12-04": 0
     }
   }
 ]
